@@ -1,3 +1,12 @@
 node_modules
-package-lock.json
+.git
+.gitignore
+Dockerfile
+docker-compose.yml
+npm-debug.log
+README.md
 .env
+build
+dist
+coverage
+.cache
